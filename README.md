@@ -28,8 +28,8 @@ The application uses TCP communication to establish a reliable connection betwee
 ```text
 DNS-Client-Server/
 │
-├── DNS_CLIENT.py
-├── DNS_SERVER.py
+├── DNS-CLIENT.py
+├── DNS-SERVER.py
 └── README.md
 ```
 
@@ -59,7 +59,7 @@ Download the project files and open the project folder in VS Code.
 Open the terminal and execute:
 
 ```bash
-python DNS_SERVER.py
+python DNS-SERVER.py
 ```
 
 The server will display:
@@ -74,7 +74,7 @@ Waiting for client connection...
 Open another terminal and execute:
 
 ```bash
-python DNS_CLIENT.py
+python DNS-CLIENT.py
 ```
 
 ### Step 4: Enter a Domain Name
